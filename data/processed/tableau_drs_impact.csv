@@ -1,0 +1,17 @@
+circuit_name,pre_drs_poles,pre_drs_wins,pre_drs_conversion_rate,post_drs_poles,post_drs_wins,post_drs_conversion_rate,rate_change_delta
+Autódromo José Carlos Pace,28.0,10.0,35.71,13.0,8.0,61.54,25.82
+Bahrain International Circuit,7.0,3.0,42.86,14.0,7.0,50.0,7.14
+Shanghai International Circuit,7.0,4.0,57.14,10.0,6.0,60.0,2.86
+Circuit de Spa-Francorchamps,43.0,13.0,30.23,14.0,8.0,57.14,26.91
+Hungaroring,25.0,11.0,44.0,14.0,5.0,35.71,-8.29
+Circuit de Barcelona-Catalunya,20.0,16.0,80.0,14.0,8.0,57.14,-22.86
+Autódromo Hermanos Rodríguez,15.0,7.0,46.67,9.0,4.0,44.44,-2.22
+Silverstone Circuit,44.0,16.0,36.36,15.0,6.0,40.0,3.64
+Sepang International Circuit,12.0,6.0,50.0,7.0,3.0,42.86,-7.14
+Albert Park Grand Prix Circuit,15.0,7.0,46.67,12.0,4.0,33.33,-13.33
+Circuit de Monaco,58.0,24.0,41.38,13.0,8.0,61.54,20.16
+Red Bull Ring,25.0,7.0,28.0,13.0,7.0,53.85,25.85
+Hockenheimring,32.0,16.0,50.0,5.0,2.0,40.0,-10.0
+Suzuka Circuit,22.0,11.0,50.0,12.0,7.0,58.33,8.33
+Autodromo Nazionale di Monza,62.0,18.0,29.03,14.0,7.0,50.0,20.97
+Circuit Gilles Villeneuve,31.0,14.0,45.16,12.0,7.0,58.33,13.17
